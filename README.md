@@ -21,13 +21,13 @@
 
 ## 🎯 Sobre mim
 
-Desenvolvedor full stack trabalhando com **Java/Spring Boot** no backend e **React** no frontend. Na **Suco Prat's**, desenvolvo formulários e processos no **TOTVS Fluig** para o Departamento Agrícola, integrações com o **PIMS** e automações com **n8n** e **Python** (alimentação de datasets e relatórios enviados no WhatsApp a partir de webhooks do Fluig), além de dar suporte técnico via GLPI. Na **MPG Sistemas**, empresa de software que fundei com dois sócios, desenvolvo produtos próprios em **Java/Spring Boot + React**, como o ERP financeiro **MPG Gestão** (NFS-e nacional, boleto/PIX com o Banco Inter, régua de cobrança) e o **MPG SIGREST**, que nasceu do meu projeto de restaurantes.
+Desenvolvedor full stack trabalhando com **Java/Spring Boot** no backend e **React** no frontend. Na **Suco Prat's**, desenvolvo formulários e processos no **TOTVS Fluig** para o Departamento Agrícola, integrações com o **PIMS** e automações com **n8n** e **Python** (alimentação de datasets e relatórios enviados no WhatsApp a partir de webhooks do Fluig), além de dar suporte técnico via GLPI. Na **MPG Sistemas**, empresa de software que fundei com dois sócios, desenvolvo produtos próprios em **Java/Spring Boot + React**, como o **MPG Pátio** (fila de caminhões em tempo real com app mobile), o ERP financeiro **MPG Gestão** (NFS-e nacional, boleto/PIX com o Banco Inter, régua de cobrança) e o **MPG SIGREST**, que nasceu do meu projeto de restaurantes.
 
 Gosto de transformar processos manuais (papel, planilha, retrabalho) em sistemas simples de usar no dia a dia de quem está na operação.
 
 ### 🇬🇧 In English
 
-Full stack developer (**Java/Spring Boot + React**, PostgreSQL, Docker, GitHub Actions). Co-founder of **MPG Sistemas**, a Brazilian software company with its own products for industry, businesses, restaurants and the public sector. There I build features for **MPG Gestão**, our billing and finance ERP: Brazil's national e-invoice (NFS-e) API integration, bank slip + PIX payments with Banco Inter, automated dunning, optimistic locking for concurrent payments, security fixes and off-site backups. I also build workflow apps and integrations on **TOTVS Fluig** for an agribusiness company. Open to remote opportunities.
+Full stack developer (**Java/Spring Boot + React**, PostgreSQL, Docker, GitHub Actions). Co-founder of **MPG Sistemas**, a Brazilian software company with its own products for industry, businesses, restaurants and the public sector. There I build **MPG Pátio**, a real-time truck yard and queue system (Spring Boot, WebSocket, React and a mobile app), and **MPG Gestão**, our billing and finance ERP: Brazil's national e-invoice (NFS-e) API integration, bank slip + PIX payments with Banco Inter, automated dunning, optimistic locking for concurrent payments, security fixes and off-site backups. I also build workflow apps and integrations on **TOTVS Fluig** for an agribusiness company. Open to remote opportunities.
 
 ---
 
@@ -87,8 +87,17 @@ Contratos, faturamento de mensalidades, contas a receber e a pagar, cobrança, n
 #### 🍽️ MPG SIGREST · gestão para restaurantes
 Começou como o meu projeto [SigRest](https://github.com/diordelucas/sigrest) e virou produto da MPG: pedidos e encomendas em quadro de etapas, produção com ficha técnica e custo, estoque, compras e caixa.
 
-#### 🚚 MPG Pátio · gestão de pátio e fila de carregamento
-Plataforma para indústrias controlarem o pátio da chegada à saída: fila de carga e descarga, chamada de motoristas com painel de TV e aviso automático pelo WhatsApp, checklists, romaneios, leitura de placas e histórico operacional.
+#### 🚚 MPG Pátio · gestão de pátio e fila de caminhões
+Controle da entrada de caminhões na indústria (começou na descarga de mandioca em fecularias): fila por "número da vez", chamada em tempo real por WebSocket, painel de TV para os motoristas, app mobile para quem opera o pátio, checklists de carga e relatórios. Mais de 45 PRs meus, entre eles:
+- **App mobile das filas**: chamar, finalizar, reordenar, pular e retornar caminhões nas filas de carga e descarga
+- **Checklist de inspeção configurável**: catálogo dinâmico de perguntas, validação de obrigatórios e cancelamento em cascata junto com a entrada
+- **Dashboard**: indicador de ciclo completo (da entrada até a descarga), destaque do gargalo da fila e indicadores por fila
+- **Fila e painel**: notificações do navegador para nova entrada, rolagem automática da lista de aguardando, reentrada de placa na descarga com índice único corrigido
+- **Segurança e permissões**: revogação de sessão, segredo obrigatório em produção e permissões reorganizadas em árvore por módulo
+- **Cadastros**: preenchimento pelo CNPJ (Receita Federal) e endereço pelo CEP
+- **CI**: build do APK só quando o push mexe no app mobile
+
+**Stack:** Java 17 · Spring Boot 3 · Spring Security/JWT · JPA · Envers · Flyway · PostgreSQL · WebSocket (STOMP) · React 19 · MUI · Docker · GitHub Actions
 
 #### 🏦 MPG Revisional · auditoria de contratos bancários
 SaaS para advogados: lê contratos de financiamento por OCR, descobre a taxa de juros real por métodos numéricos, compara com as taxas do Banco Central e gera o laudo em PDF.  
