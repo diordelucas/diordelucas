@@ -43,7 +43,7 @@ Gosto de pegar um processo feito no papel ou na planilha e transformar em um sis
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,postgres,docker,githubactions,python,git,linux&perline=11" alt="Java, Spring, React, TypeScript, JavaScript, PostgreSQL, Docker, GitHub Actions, Python, Git, Linux" />
+<img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,postgres,docker,githubactions,python,git&perline=10" alt="Java, Spring, React, TypeScript, JavaScript, PostgreSQL, Docker, GitHub Actions, Python, Git" />
 
 ![TOTVS Fluig](https://img.shields.io/badge/TOTVS%20Fluig-0066CC?style=flat-square)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
