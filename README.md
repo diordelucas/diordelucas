@@ -9,7 +9,7 @@
 
 **Desenvolvedor Full Stack | Java/Spring Boot + React**
 
-🏢 Desenvolvedor @ **Suco Prat's** · Sócio-Desenvolvedor @ **MPG Sistemas**  
+🏢 Desenvolvedor @ **Suco Prat's** · Sócio-fundador @ **[MPG Sistemas](https://mpgsistemas.tec.br)**  
 🎓 Sistemas de Informação (UNIPAR) · 📍 Paranavaí – PR, Brasil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/george-manganelli/)
@@ -21,9 +21,13 @@
 
 ## 🎯 Sobre mim
 
-Desenvolvedor full stack trabalhando com **Java/Spring Boot** no backend e **React** no frontend. Na **Suco Prat's**, desenvolvo formulários e processos no **TOTVS Fluig** para o Departamento Agrícola, integrações com o **PIMS** e automações com **n8n** e **Python** (alimentação de datasets e relatórios enviados no WhatsApp a partir de webhooks do Fluig), além de dar suporte técnico via GLPI. Na **MPG Sistemas**, sou sócio e desenvolvo soluções web para clientes.
+Desenvolvedor full stack trabalhando com **Java/Spring Boot** no backend e **React** no frontend. Na **Suco Prat's**, desenvolvo formulários e processos no **TOTVS Fluig** para o Departamento Agrícola, integrações com o **PIMS** e automações com **n8n** e **Python** (alimentação de datasets e relatórios enviados no WhatsApp a partir de webhooks do Fluig), além de dar suporte técnico via GLPI. Na **MPG Sistemas**, empresa de software que fundei com dois sócios, desenvolvo produtos próprios em **Java/Spring Boot + React**, como o ERP financeiro **MPG Gestão** (NFS-e nacional, boleto/PIX com o Banco Inter, régua de cobrança) e o **MPG SIGREST**, que nasceu do meu projeto de restaurantes.
 
 Gosto de transformar processos manuais (papel, planilha, retrabalho) em sistemas simples de usar no dia a dia de quem está na operação.
+
+### 🇬🇧 In English
+
+Full stack developer (**Java/Spring Boot + React**, PostgreSQL, Docker, GitHub Actions). Co-founder of **MPG Sistemas**, a Brazilian software company with its own products for industry, businesses, restaurants and the public sector. There I build features for **MPG Gestão**, our billing and finance ERP: Brazil's national e-invoice (NFS-e) API integration, bank slip + PIX payments with Banco Inter, automated dunning, optimistic locking for concurrent payments, security fixes and off-site backups. I also build workflow apps and integrations on **TOTVS Fluig** for an agribusiness company. Open to remote opportunities.
 
 ---
 
@@ -64,13 +68,31 @@ Gosto de transformar processos manuais (papel, planilha, retrabalho) em sistemas
 
 ---
 
-### **MPG Sistemas** · Sócio-Desenvolvedor
+### **[MPG Sistemas](https://mpgsistemas.tec.br)** · Sócio-fundador e Desenvolvedor · 2026–atual
 
-Desenvolvimento de soluções web para clientes, em sociedade com Matheus e Pedro.
+Empresa de software que fundei em 2026 com Matheus e Pedro. Temos produtos próprios para indústria, empresas, restaurantes e setor público, todos na mesma base: **Java/Spring Boot + React**, PostgreSQL, Docker e deploy automatizado com GitHub Actions em VPS própria. Além de programar, participo da apresentação, implantação e suporte com os clientes.
 
-- APIs REST com **Java/Spring Boot** e persistência em **PostgreSQL**
-- **MPG Pátio**: sistema web de gestão de pátio e fila de carregamento para a indústria, com acompanhamento do status de cada carga e avisos automáticos aos motoristas pelo WhatsApp
-- **Sistema Revisional Bancário Web**: análise de contratos bancários, em migração para Java/Spring Boot
+#### 💼 MPG Gestão · ERP administrativo e financeiro
+Contratos, faturamento de mensalidades, contas a receber e a pagar, cobrança, notas fiscais e conciliação, em produção para a própria MPG. O que eu desenvolvi:
+- **NFS-e Nacional**: integração com a API da SEFIN Nacional para emitir a nota de serviço no padrão nacional, com log do XML enviado e recebido para diagnóstico
+- **Boleto + PIX com o Banco Inter**: emissão da cobrança direto pela API do banco
+- **Régua de cobrança automática**: lembrete antes do vencimento e aviso de atraso, sem ninguém precisar lembrar
+- **Consistência financeira**: trava otimista (optimistic locking) em títulos e cobranças contra baixa concorrente e testes das bordas de baixa, estorno, cancelamento e da idempotência do faturamento
+- **Segurança**: correção dos 9 achados de uma auditoria de segurança, com testes de autorização por perfil
+- **Infra e confiabilidade**: backup off-site com rclone e restore documentado, alerta por webhook quando deploy ou backup falham, ajustes no pipeline de CI/CD
+- **Cadastros**: consulta automática de CNPJ e CEP com detecção de PF/PJ, máscaras e validação, exclusão lógica no lugar de apagar registros
+
+**Stack:** Java 17 · Spring Boot 3 · Spring Security/JWT · JPA · Flyway · PostgreSQL · React 19 · TypeScript · Tailwind · Docker · GitHub Actions
+
+#### 🍽️ MPG SIGREST · gestão para restaurantes
+Começou como o meu projeto [SigRest](https://github.com/diordelucas/sigrest) e virou produto da MPG: pedidos e encomendas em quadro de etapas, produção com ficha técnica e custo, estoque, compras e caixa.
+
+#### 🚚 MPG Pátio · gestão de pátio e fila de carregamento
+Plataforma para indústrias controlarem o pátio da chegada à saída: fila de carga e descarga, chamada de motoristas com painel de TV e aviso automático pelo WhatsApp, checklists, romaneios, leitura de placas e histórico operacional.
+
+#### 🏦 MPG Revisional · auditoria de contratos bancários
+SaaS para advogados: lê contratos de financiamento por OCR, descobre a taxa de juros real por métodos numéricos, compara com as taxas do Banco Central e gera o laudo em PDF.  
+**Stack:** Java 17 · Spring Boot · PostgreSQL · Flyway · PDFBox · Tesseract (Tess4J) · MinIO
 
 ---
 
@@ -95,7 +117,8 @@ Desenvolvimento de soluções web para clientes, em sociedade com Matheus e Pedr
 
 ### 🍽️ [SigRest – Sistema de Gestão para Restaurantes](https://github.com/diordelucas/sigrest)
 Sistema web com módulos de pedidos, estoque, clientes e financeiro.  
-**Stack:** Java/Spring Boot · React · PostgreSQL
+**Stack:** Java/Spring Boot · React · PostgreSQL · Docker  
+Hoje é a base do **MPG SIGREST**, produto da MPG Sistemas.
 
 ---
 
